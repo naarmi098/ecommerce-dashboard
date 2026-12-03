@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopimran| Orders</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+
+
+
+<nav class="top-navigation">
+    <a href="index.html">Dashboard</a>
+    <a href="products.html">Products</a>
+    <a href="orders.html">Orders</a>
+    <a href="customers.html">Customers</a>
+</nav>
+
+
+    <aside class="sidebar">
+        <a href="index.html" class="logo">Shop<span>Ease</span>.</a>
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link"><span>▦</span> Dashboard</a>
+            <a href="products.html" class="nav-link"><span>□</span> Products</a>
+            <a href="orders.html" class="nav-link active"><span>▤</span> Orders</a>
+            <a href="customers.html" class="nav-link"><span>♙</span> Customers</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">A</div>
+            <div>
+                <strong>Admin User</strong>
+                <small>Store Manager</small>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Orders</h1>
+                <p>Track and manage customer orders.</p>
+            </div>
+        </header>
+
+        <section class="content-card">
+
+            <div class="section-heading">
+                <div>
+                    <h2>All Orders</h2>
+                    <p>Customer order information.</p>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Product</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="orders-list"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <footer>© 2026 ShopEase. All rights reserved.</footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
