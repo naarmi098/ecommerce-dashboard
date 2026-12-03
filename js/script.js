@@ -102,39 +102,35 @@ try {
     orders = defaultOrders;
 }
 
+
 // CUSTOMERS
 const customers = [
     {
-        name: "John Smith",
-        email: "john@gmail.com",
+        name: "Abdi",
+        email: "abdi@gmail.com",
         location: "Nairobi",
         orders: 5
     },
     {
-        name: "Mary James",
-        email: "mary@gmail.com",
+        name: "Imran",
+        email: "imran@gmail.com",
         location: "Mombasa",
         orders: 3
     },
     {
-        name: "David Peter",
-        email: "david@gmail.com",
+        name: "Zakaria",
+        email: "zakaria@gmail.com",
         location: "Kisumu",
         orders: 2
     },
     {
-        name: "Sarah Jane",
-        email: "sarah@gmail.com",
+        name: "Abdala",
+        email: "abdala@gmail.com",
         location: "Nakuru",
         orders: 4
-    },
-    {
-        name: "James Brown",
-        email: "james@gmail.com",
-        location: "Eldoret",
-        orders: 1
     }
 ];
+
 
 // FORMAT MONEY
 function formatMoney(amount) {
