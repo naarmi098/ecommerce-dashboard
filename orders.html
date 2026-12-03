@@ -4,61 +4,88 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shopimran| Orders</title>
+    <title>Orders - ShopEase</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-
-
-
-<nav class="top-navigation">
-    <a href="index.html">Dashboard</a>
-    <a href="products.html">Products</a>
-    <a href="orders.html">Orders</a>
-    <a href="customers.html">Customers</a>
-</nav>
-
-
     <aside class="sidebar">
-        <a href="index.html" class="logo">Shop<span>Ease</span>.</a>
-        <p class="menu-label">MAIN MENU</p>
+        <h2>ShopEase</h2>
 
-        <nav class="nav-menu">
-            <a href="index.html" class="nav-link"><span>▦</span> Dashboard</a>
-            <a href="products.html" class="nav-link"><span>□</span> Products</a>
-            <a href="orders.html" class="nav-link active"><span>▤</span> Orders</a>
-            <a href="customers.html" class="nav-link"><span>♙</span> Customers</a>
+        <nav>
+            <a href="index.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html" class="active">Orders</a>
+            <a href="customers.html">Customers</a>
         </nav>
-
-        <div class="sidebar-bottom">
-            <div class="admin-avatar">A</div>
-            <div>
-                <strong>Admin User</strong>
-                <small>Store Manager</small>
-            </div>
-        </div>
     </aside>
 
     <main class="main-content">
 
+        <nav class="top-navigation">
+            <a href="index.html">Dashboard</a>
+            <a href="products.html">Products</a>
+            <a href="orders.html">Orders</a>
+            <a href="customers.html">Customers</a>
+        </nav>
+
         <header class="topbar">
-            <div>
-                <h1>Orders</h1>
-                <p>Track and manage customer orders.</p>
-            </div>
+            <h1>Orders Management</h1>
+            <p>View, edit and manage customer orders.</p>
         </header>
 
+        <!-- EDIT ORDER FORM -->
+        <section class="form-card" id="edit-order-section" hidden>
+            <h2>Edit Order</h2>
+
+            <form id="edit-order-form">
+
+                <input type="hidden" id="edit-order-id">
+
+                <div class="form-group">
+                    <label for="edit-customer">Customer Name</label>
+                    <input type="text" id="edit-customer" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-product">Product</label>
+                    <input type="text" id="edit-product" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-amount">Amount (KSh)</label>
+                    <input type="number" id="edit-amount" min="1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="edit-status">Order Status</label>
+                    <select id="edit-status" required>
+                        <option value="Pending">Pending</option>
+                        <option value="Completed">Completed</option>
+                        <option value="Cancelled">Cancelled</option>
+                    </select>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="add-btn">
+                        Save Changes
+                    </button>
+
+                    <button type="button" id="cancel-edit-btn" class="cancel-btn">
+                        Cancel
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- ORDERS TABLE -->
         <section class="content-card">
 
-            <div class="section-heading">
-                <div>
-                    <h2>All Orders</h2>
-                    <p>Customer order information.</p>
-                </div>
-            </div>
+            <h2>All Orders</h2>
 
-            <div class="table-wrapper">
+            <div class="table-responsive">
                 <table>
                     <thead>
                         <tr>
@@ -67,18 +94,17 @@
                             <th>Product</th>
                             <th>Amount</th>
                             <th>Status</th>
+                            <th>Actions</th>
                         </tr>
                     </thead>
+
                     <tbody id="orders-list"></tbody>
                 </table>
             </div>
 
         </section>
 
-        <footer>© 2026 ShopEase. All rights reserved.</footer>
-
     </main>
 
-    <script src="js/script.js"></script>
 </body>
 </html>
